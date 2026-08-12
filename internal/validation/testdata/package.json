@@ -1,0 +1,27 @@
+{
+  "name": "testdata",
+  "type": "module",
+  "version": "0.0.0",
+  "description": "Extracts test data from github.com/graphql/graphql-js",
+  "main": "",
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "graphql": "github:graphql/graphql-js",
+    "mocha": "^11.7.5",
+    "typescript": "^6.0.3"
+  },
+  "scripts": {
+    "export": "node export.cjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/graph-gophers/graphql-go.git"
+  },
+  "author": "",
+  "license": "BSD-3-Clause",
+  "bugs": {
+    "url": "https://github.com/graph-gophers/graphql-go/issues"
+  },
+  "homepage": "https://github.com/graph-gophers/graphql-go#readme"
+}
